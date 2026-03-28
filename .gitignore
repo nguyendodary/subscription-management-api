@@ -1,0 +1,6 @@
+logs/
+node_modules/
+.env
+*.log
+prisma/dev.db
+prisma/*.db

@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+logs
+prisma/dev.db
+prisma/*.db
+.env
+.git
+.gitignore
+README.md
+.dockerignore
